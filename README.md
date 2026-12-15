@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
+  <h1>Hi, I'm Your Name 👋</h1>
+  <p>Building web tools, open-source utilities, and developer workflows.</p>
+</div>
 
-<!--
-**uxgsupport01/uxgsupport01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
+- 🔭 Currently working on **Project Name**
+- 🌱 Exploring **Rust & Distributed Systems**
+- 💬 Ask me about **TypeScript, React, or API design**
+- 📫 Reach me at **you@example.com**
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
